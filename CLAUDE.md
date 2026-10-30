@@ -59,8 +59,9 @@ The app runs inside a detached tmux session named `worldpackers`. `bin/start.sh`
 
 ## Feature Development Workflow (EPCT)
 
-For TODO items, use `/epct` (global checkpoint/test-plan process defined in
-`~/.config/claude/commands/epct.md`). Preview info for its Phase 1:
+For to-dos (this repo's Things project), use `/epct` (global
+checkpoint/test-plan process defined in `~/.config/claude/commands/epct.md`).
+Preview info for its Phase 1:
 
 - App: http://localhost:5050 (tmux session `worldpackers`). Flask may not
   hot-reload — restart with `tmux kill-session -t worldpackers && bin/start.sh`
